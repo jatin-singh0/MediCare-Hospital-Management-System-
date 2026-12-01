@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hospital Management System</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="badge">🏥</div>
+    <div><h1>Medi<b>Care</b> Hospital</h1><p>Hospital Management System</p></div>
+  </div>
+  <div class="hdate"><b id="clock"></b><small id="date"></small></div>
+</header>
+<main>
+  <div class="stats" id="stats"></div>
+  <div id="sections"></div>
+</main>
+<div id="modal"><form id="f" autocomplete="off"><h3 id="mt"></h3><div id="fb"></div>
+  <div class="row"><button type="button" class="btn dark" onclick="closeM()">Cancel</button><button class="btn">Save</button></div></form></div>
+<div id="toast"></div>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
